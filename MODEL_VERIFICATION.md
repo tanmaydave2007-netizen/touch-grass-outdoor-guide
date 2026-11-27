@@ -1,4 +1,4 @@
-# Model verification checklist
+# Model verification checklist 
 
 Recommended challenge path, checked on 2026-10-10:
 
