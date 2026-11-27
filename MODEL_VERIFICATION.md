@@ -9,7 +9,7 @@ Recommended challenge path, checked on 2026-10-10:
 - Inference mode in this project: hosted API call via OpenRouter. The weights are not downloaded/run locally by this app.
 
 ## Evidence to capture before claiming successful use
-
+ 
 1. Start the local app.
 2. Open Plan my outing, expand AI connection settings.
 3. Enter your own OpenRouter API key; do not share it in screenshots or commit it.
